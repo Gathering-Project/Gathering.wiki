@@ -1,20 +1,33 @@
-# 젠킨스 서버 포트 중복으로 인한 403 오류
+
+# redis sentinel 권한 오류
 
 ## 🚨 문제 발생
 
-![image](https://github.com/user-attachments/assets/5979263a-d081-40ef-b0a0-806946fad075)
-- JMeter에서 회원가입 요청을 시도할 때 403 에러가 발생함.
+![image](https://github.com/user-attachments/assets/290f061f-4a2e-4e75-b24a-8fb80978689a)
+
+```
+$ docker logs redis-sentinel-1
+9:X 29 Oct 2024 06:00:17.932 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+9:X 29 Oct 2024 06:00:17.932 # Redis version=6.0.20, bits=64, commit=00000000, modified=0, pid=9, just started
+9:X 29 Oct 2024 06:00:17.932 # Configuration loaded
+9:X 29 Oct 2024 06:00:17.933 * Running mode=sentinel, port=26379.
+9:X 29 Oct 2024 06:00:17.950 # Sentinel ID is df60c0db3c50cc8cb2df55800e4d68b3f4a3d1be
+9:X 29 Oct 2024 06:00:17.951 # +monitor master mymaster 172.18.0.2 6379 quorum 2
+9:X 29 Oct 2024 06:00:22.970 # +sdown master mymaster 172.18.0.2 6379
+```
+- 모든 이미지가 활성화 상태임에도 승격테스트가 10분 이상 지연됨.
 
 <br>
 
 ## 💭 문제 원인
-- 터미널에서 `curl` 명령어를 통해 확인한 결과, Jenkins 권한 문제로 인해 발생한 것으로 판명됨.
-- Jenkins 권한을 해제하고 토큰 값을 Header Manager에 주입해도 실패함.
-- 시큐리티 설정에서 전체 공개로 변경해도 여전히 실패함.
-- **같은 8080 포트를 공유하고 있는 것**이 원인으로 확인됨.
+- 초기 설정된 센티넬의 타임아웃 값이 너무 짧아, 마스터 노드 승격 테스트가 원활히 진행되지 않음.
 
 <br>
 
 ## 🔫해결 방법
-- JMeter 요청에서 사용하는 포트를 **8080에서 9090으로 수정**하니 정상적으로 요청이 성공함.
+- 승격에 일정 시간이 소요되기 때문에 시간을 타이트하지 않게 변경함
+    - **SENTINEL_DOWN_AFTER 1초 → 10초**
+        - 센티넬이 마스터 노드를 다운으로 간주하기까지의 시간
+    - **SENTINEL_FAILOVER 5초 → 15초**
+        - 티넬이 마스터 노드 실패 후 새 마스터로 전환하는 데 걸리는 최대 시간
 
