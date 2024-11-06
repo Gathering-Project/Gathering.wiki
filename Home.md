@@ -1,4 +1,4 @@
-# 기술적 의사결정
+# 💡 기술적 의사결정
 ## Insight
 * [🫙 캐싱](https://github.com/Gathering-Project/Gathering/wiki/%EC%BA%90%EC%8B%B1) <br>
 * [🚀 인덱싱](https://github.com/Gathering-Project/Gathering/wiki/%EC%9D%B8%EB%8D%B1%EC%8B%B1) <br>
@@ -6,10 +6,18 @@
 
 <br>
 
-# 트러블 슈팅
+# 🔫 트러블 슈팅
 
 ## Backend
-* [🚫 test page](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%9A%AB-test-page)
+
+* [gitignore 동작 오류]()
+* [만료된 토큰 403 오류]()
+* [@Transaction(readOnly = true) 이슈]()
+* [redis sentinel 권한 오류]()
+* [redis sentinel 승격 테스트 실패 오류]()
+* [젠킨스 서버 포트 중복으로 인한 403오류]()
+* [kafka 버전관리 오류]()
+* [Kafka로 서버간 데이터 전송시 직렬화,역직렬화 실패 오류]()
 
 ## DevOps
-* [🚫 test page](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%9A%AB-test-page)
+* [EC2 환경변수 오류]()
