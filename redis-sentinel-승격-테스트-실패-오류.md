@@ -1,6 +1,4 @@
 
-# redis sentinel 승격테스트 실패
-
 ## 🚨 문제 발생
 
 ![image](https://github.com/user-attachments/assets/290f061f-4a2e-4e75-b24a-8fb80978689a)
