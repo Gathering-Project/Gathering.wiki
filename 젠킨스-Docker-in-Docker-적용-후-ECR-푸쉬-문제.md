@@ -1,16 +1,18 @@
-문제 발생
+# 젠킨스 Docker in Docker 적용 후 ECR 푸쉬 문제
+
+## 문제 발생
 
 - Jenkins 안에 도커 데몬에 접근할려고 하니 접근이 불가하다는 로그가 뜸
 
 docker exec -u jenkins -it jenkins-docker bash
 
-문제 원인
+## 문제 원인
 
 - 접근 권한 문제로 인해 도커 데몬에 접근 불가 
 
 docker exec -u root -it <젠킨스 컨테이너 ID> bash ← 해당 명령어로 접근 가능
 
-문제 해결
+## 문제 해결
 
 - 루트 권한 부여로 접근 권한 해결 → 푸쉬 결과 ECR로 이미지 저장된 결과 확인
 
