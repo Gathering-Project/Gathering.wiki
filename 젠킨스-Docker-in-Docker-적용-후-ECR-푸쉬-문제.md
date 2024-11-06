@@ -4,14 +4,14 @@
 
 - Jenkins 안에 도커 데몬에 접근할려고 하니 접근이 불가하다는 로그가 뜸
 
-'docker exec -u jenkins -it jenkins-docker bash' <- 루트 권한 없이 접속
+`docker exec -u jenkins -it jenkins-docker bash` <- 루트 권한 없이 접속
 <br>
 
 ## 💭 문제 원인
 
 - 접근 권한 문제로 인해 도커 데몬에 접근 불가 
 
-'docker exec -u root -it <젠킨스 컨테이너 ID> bash ← 해당 명령어로 접근 가능' <- 루트 권한으로 접속
+`docker exec -u root -it <젠킨스 컨테이너 ID> bash ← 해당 명령어로 접근 가능` <- 루트 권한으로 접속
 <br>
 
 ## 🔫해결 방법
