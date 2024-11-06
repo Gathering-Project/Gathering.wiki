@@ -1,5 +1,5 @@
 
-# redis sentinel 권한 오류
+# redis sentinel 승격테스트 실패
 
 ## 🚨 문제 발생
 
