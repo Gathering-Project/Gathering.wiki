@@ -8,7 +8,6 @@
 * [🫙 캐싱 인사이트 도출](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%AB%99-%EC%BA%90%EC%8B%B1) <br>
 * [🚀 인덱싱 인사이트 도출](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%9A%80-%EC%9D%B8%EB%8D%B1%EC%8B%B1-%EC%9D%B8%EC%82%AC%EC%9D%B4%ED%8A%B8-%EB%8F%84%EC%B6%9C) <br>
 * [🔒 동시성제어 인사이트 도출](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%94%92-%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%A0%9C%EC%96%B4-%EC%9D%B8%EC%82%AC%EC%9D%B4%ED%8A%B8-%EB%8F%84%EC%B6%9C) <br>
-* [🍃 채팅 서비스 기술적 의사결정](https://github.com/Gathering-Project/Gathering/wiki/%EC%B1%84%ED%8C%85-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95) <br>
 
 <br>
 
