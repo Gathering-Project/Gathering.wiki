@@ -99,6 +99,9 @@
 <br>
 
 * 이벤트 참가 신청 시퀀스 다이어램 
+
+<br>
+
    ![Untitled diagram-2024-11-08-050011](https://github.com/user-attachments/assets/8368ff53-0b87-4311-a3b1-e8f77723e3f2)
 
 <br> 
