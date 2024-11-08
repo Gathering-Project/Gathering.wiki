@@ -1,4 +1,3 @@
-# @Transaction(readOnly = true) 이슈
 
 ## @Transaction
 

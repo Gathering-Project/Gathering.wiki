@@ -1,4 +1,3 @@
-# redis sentinel 권한 오류
 
 ## 🚨 문제 발생
 
