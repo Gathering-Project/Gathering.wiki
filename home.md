@@ -8,7 +8,7 @@
 # 📊 Insight
 * [🫙 캐싱 인사이트 도출](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%AB%99-%EC%BA%90%EC%8B%B1) <br>
 * [🚀 인덱싱 인사이트 도출](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%9A%80-%EC%9D%B8%EB%8D%B1%EC%8B%B1-%EC%9D%B8%EC%82%AC%EC%9D%B4%ED%8A%B8-%EB%8F%84%EC%B6%9C) <br>
-* [🔒 동시성제어 인사이트 도출](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%94%92-%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%A0%9C%EC%96%B4-%EC%9D%B8%EC%82%AC%EC%9D%B4%ED%8A%B8-%EB%8F%84%EC%B6%9C) <br>
+* [🔒 동시성제어 테스트 결과 (분산락 VS 낙관락)](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%94%92-%EB%8F%99%EC%8B%9C%EC%84%B1%EC%A0%9C%EC%96%B4-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%B0%EA%B3%BC-(%EB%B6%84%EC%82%B0%EB%9D%BD-VS-%EB%82%99%EA%B4%80%EB%9D%BD) <br>
 
 <br>
 
