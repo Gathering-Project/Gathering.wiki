@@ -1,5 +1,10 @@
 # 💡 기술적 의사결정
-## Insight
+* [🍃 채팅 서비스 기술적 의사결정](https://github.com/Gathering-Project/Gathering/wiki/%EC%B1%84%ED%8C%85-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95) <br>
+
+
+<br>
+
+# 📊 Insight
 * [🫙 캐싱 인사이트 도출](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%AB%99-%EC%BA%90%EC%8B%B1) <br>
 * [🚀 인덱싱 인사이트 도출](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%9A%80-%EC%9D%B8%EB%8D%B1%EC%8B%B1-%EC%9D%B8%EC%82%AC%EC%9D%B4%ED%8A%B8-%EB%8F%84%EC%B6%9C) <br>
 * [🔒 동시성제어 인사이트 도출](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%94%92-%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%A0%9C%EC%96%B4-%EC%9D%B8%EC%82%AC%EC%9D%B4%ED%8A%B8-%EB%8F%84%EC%B6%9C) <br>
@@ -7,12 +12,14 @@
 
 <br>
 
+
+
 # 🔫 트러블 슈팅
 
 ## Backend
 
 * [gitignore 동작 오류](https://github.com/Gathering-Project/Gathering/wiki/gitignore-%EB%8F%99%EC%9E%91-%EC%98%A4%EB%A5%98) <br>
-* [만료된 토큰 403 오류](https://github.com/Gathering-Project/Gathering/wiki/%EB%A7%8C%EB%A3%8C%EB%90%9C-%ED%86%A0%ED%81%B0-403-%EC%98%A4%EB%A5%98) <br>
+* [Jmeter 만료된 토큰 403 오류](https://github.com/Gathering-Project/Gathering/wiki/%EB%A7%8C%EB%A3%8C%EB%90%9C-%ED%86%A0%ED%81%B0-403-%EC%98%A4%EB%A5%98) <br>
 * [@Transaction(readOnly = true) 이슈](https://github.com/Gathering-Project/Gathering/wiki/@Transaction(readOnly-=-true)-%EC%9D%B4%EC%8A%88) <br>
 * [redis sentinel 권한 오류](https://github.com/Gathering-Project/Gathering/wiki/redis-sentinel-%EA%B6%8C%ED%95%9C-%EC%98%A4%EB%A5%98) <br>
 * [redis sentinel 승격 테스트 실패 오류](https://github.com/Gathering-Project/Gathering/wiki/redis-sentinel-%EC%8A%B9%EA%B2%A9-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%8B%A4%ED%8C%A8-%EC%98%A4%EB%A5%98) <br>
