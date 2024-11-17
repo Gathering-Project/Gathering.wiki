@@ -46,9 +46,8 @@ Pause Duration | 5ms | 8.75ms | 75% 증가
 </ol>
 <p>Collections ops/s가 <strong>30.6% 감소</strong>하여 GC 발생 빈도가 줄어듦.</p>
 <p>이는 메시지 처리량이 과도하지 않아 메모리 사용이 안정화되었음을 의미.</p>
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/688de514-02ee-476e-8850-6629861e355f/image.png" alt="image.png"></p>
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/9b36c477-7a6a-475c-98b4-6e15e644c77f/image.png" alt="image.png"></p>
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/63c13f8c-a070-4a65-926c-5fb5719f9049/image.png" alt="image.png"></p>
+
+
 <ol start="2">
 <li><strong>Pause Duration의 안정화</strong></li>
 </ol>
