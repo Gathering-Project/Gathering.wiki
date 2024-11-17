@@ -57,7 +57,7 @@ Pause Duration | 5ms | 8.75ms | 75% 증가
 
 ![image (21)](https://github.com/user-attachments/assets/8cf8b03f-3875-4aa0-ad0a-beda208d2919)
 
-<ol start="2">
+
 **Pause Duration의 안정화**
 
 <p>Pause Duration이 QoS 설정으로 인해 증가했으나, GC 작업이 더 효과적으로 관리됨.</p>
