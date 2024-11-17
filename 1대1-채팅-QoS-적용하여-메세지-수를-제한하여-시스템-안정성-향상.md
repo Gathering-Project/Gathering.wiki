@@ -33,7 +33,7 @@
 
 ## 문제 해결 (수치 , 개선방법, 의사결정 과정 )
 
-<p><strong>**QoS 설정 적용**</strong></p>
+**QoS 설정 적용**
 <p>RabbitMQ에서 QoS (Quality of Service) 설정을 적용하여 메시지 처리 안정성을 확보.</p>
 <p>(유저 100명이 10초간 점진적으로 부하를 일으키는 작업을 10번 반복함)</p>
 <p><strong>QoS 설정 후 결과</strong></p>
