@@ -19,15 +19,15 @@
 ## 문제 원인
 
 <ol>
-<li><strong>** 과도한 메시지 처리 **</strong></li>
+** 과도한 메시지 처리 **
 </ol>
 <p>소비자가 한 번에 처리해야 할 메시지 수가 제한되지 않아 CPU와 메모리에 과도한 부하가 발생.</p>
 <ol start="2">
-<li><strong>**메모리 관리 부족**</strong></li>
+**메모리 관리 부족**
 </ol>
 <p>메시지 소비 시, 메모리 점유 시간이 길어지고 GC 작업이 더 자주 발생하면서 성능 저하를 초래.</p>
 <ol start="3">
-<li><strong>**메시지 중복 및 손실 위험**</strong></li>
+**메시지 중복 및 손실 위험**
 </ol>
 <p>ACK/NACK 메커니즘이 적절히 설정되지 않아 메시지 중복 및 손실 가능성이 있었음.</p>
 
@@ -44,10 +44,10 @@ Collections (ops/s) | 0.0957 | 0.0733 | 30.6% 감소
 Pause Duration | 5ms | 8.75ms | 75% 증가
 
 
-<p><strong>QoS 적용 효과</strong></p>
-<ol>
-<li><strong>GC 최적화</strong></li>
-</ol>
+**QoS 적용 효과**
+
+**GC 최적화**
+
 <p>Collections ops/s가 <strong>30.6% 감소</strong>하여 GC 발생 빈도가 줄어듦.</p>
 <p>이는 메시지 처리량이 과도하지 않아 메모리 사용이 안정화되었음을 의미.</p>
 
@@ -58,8 +58,8 @@ Pause Duration | 5ms | 8.75ms | 75% 증가
 ![image (21)](https://github.com/user-attachments/assets/8cf8b03f-3875-4aa0-ad0a-beda208d2919)
 
 <ol start="2">
-<li><strong>Pause Duration의 안정화</strong></li>
-</ol>
+**Pause Duration의 안정화**
+
 <p>Pause Duration이 QoS 설정으로 인해 증가했으나, GC 작업이 더 효과적으로 관리됨.</p>
 <p>QoS 설정으로 메모리 점유가 안정화되어 시스템의 과부하가 방지됨.</p>
 
