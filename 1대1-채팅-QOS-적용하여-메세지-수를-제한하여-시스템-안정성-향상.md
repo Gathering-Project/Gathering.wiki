@@ -59,6 +59,8 @@ Pause Duration | 5ms | 8.75ms | 75% 증가
 <p>Pause Duration이 QoS 설정으로 인해 증가했으나, GC 작업이 더 효과적으로 관리됨.</p>
 <p>QoS 설정으로 메모리 점유가 안정화되어 시스템의 과부하가 방지됨.</p>
 
+![image (25)](https://github.com/user-attachments/assets/b7fb7c5f-711b-445f-af50-5d1bd34799e6)
+
 ![image (23)](https://github.com/user-attachments/assets/dc2648d9-5ba6-4cef-bac8-54c65508c6a7)
 
 ![image (24)](https://github.com/user-attachments/assets/8a21be29-c7fb-47af-81a7-e36f65ea3398)
