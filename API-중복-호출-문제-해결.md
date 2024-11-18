@@ -29,17 +29,23 @@
     
     - 10초동안 100건의 데이터 요청 (초당 10건의 요청)
     
-    ![04_캐싱o 동시성x 10초동안 100건.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/33b5fb1a-21a7-47bc-af5d-41367e0791fe/09aac528-6ca8-4fbe-96c0-5cd470d4e223.png)
+    ![04_캐싱o 동시성x 10초동안 100건](https://github.com/user-attachments/assets/9c9cb22f-657b-48fe-b31c-95184f4b190f)
+
+
     
     **Before** 
     
     - 캐싱하지 않은 초기 코드 상태에서 테스트 (캐싱x 동시성x)
     
-    ![01_데이터 없음.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/f22fd151-2795-4d11-98d5-7e20fdec75bf/01_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%97%86%EC%9D%8C.png)
+    ![01_데이터 없음](https://github.com/user-attachments/assets/5e78b1f9-a54a-4330-8c51-8d38975b1806)
+
+
     
     → 100건 요청 모두 Api 100회씩 호출하는 결과 발생
     
-    ![03_캐싱x 동시성x 10초동안 100건(결과).png](https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/6a239316-1146-4575-9be0-8dd75683e27f/0ca1804e-3652-4069-b13c-14d06c79e3a5.png)
+    ![03_캐싱x 동시성x 10초동안 100건(결과)](https://github.com/user-attachments/assets/8eb3fc1e-203c-4b0d-82ff-fcdef64b67e8)
+
+
     
     ---
     
@@ -47,8 +53,9 @@
     
     - Redis를 이용한 상태에서 테스트 (캐싱o 동시성x)
     
-    ![06_캐싱o 동시성x 10초동안 100건(결과).png](https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/b6cc6e41-e3c8-4217-9f8b-d9e39c5fc4aa/06_%EC%BA%90%EC%8B%B1o_%EB%8F%99%EC%8B%9C%EC%84%B1x_10%EC%B4%88%EB%8F%99%EC%95%88_100%EA%B1%B4(%EA%B2%B0%EA%B3%BC).png)
-    
+    ![06_캐싱o 동시성x 10초동안 100건(결과)](https://github.com/user-attachments/assets/75d579c7-3db6-4555-a295-e4e99e5e302c)
+
+
     → 첫 동시접속한 10건의 요청만 Api 호출하는 현상 발생. 이후 동시성 제어의 필요성을 느낌
     
 
@@ -76,14 +83,18 @@ API가 중복 호출되지 않도록 제어.
     
     - 10초동안 100건의 데이터 요청 (초당 10건의 요청)
     
-    ![04_캐싱o 동시성x 10초동안 100건.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/33b5fb1a-21a7-47bc-af5d-41367e0791fe/09aac528-6ca8-4fbe-96c0-5cd470d4e223.png)
-    
+    ![04_캐싱o 동시성x 10초동안 100건](https://github.com/user-attachments/assets/524ca7b8-efc5-4011-9ecd-10efcb8839df)
+
+
+
     **Before** 
     
     - Redis만 이용한 상태에서 테스트 (캐싱o 동시성x)
     
-    ![01_데이터 없음.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/f22fd151-2795-4d11-98d5-7e20fdec75bf/01_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%97%86%EC%9D%8C.png)
-    
+    ![01_데이터 없음](https://github.com/user-attachments/assets/813f8c84-59f1-4d35-a75c-cda3f241efef)
+
+
+
     → 첫 동시접속한 10건의 요청만 Api 호출하는 현상 발생.
     
     ![06_캐싱o 동시성x 10초동안 100건(결과).png](https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/37b10481-d6a6-4e68-a1c1-79f7788aa27c/06_%EC%BA%90%EC%8B%B1o_%EB%8F%99%EC%8B%9C%EC%84%B1x_10%EC%B4%88%EB%8F%99%EC%95%88_100%EA%B1%B4(%EA%B2%B0%EA%B3%BC).png)
@@ -94,7 +105,8 @@ API가 중복 호출되지 않도록 제어.
     
     - 분산 락을 이용한 동시성 제어 후 테스트 (캐싱o 동시성o)
     
-    ![07_캐싱o 동시성o 10초동안 100건(결과).png](https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/36536c55-3fa9-4d87-8c42-ce17ac2e7371/d2d00637-206c-496f-a45d-8f8eab810737.png)
+    ![07_캐싱o 동시성o 10초동안 100건(결과)](https://github.com/user-attachments/assets/2a83783c-be76-4237-b3c1-00cb7b76bd94)
+
     
     → 100회의 요청에도 1건의 Api 호출만 일어나는 것을 확인
     
