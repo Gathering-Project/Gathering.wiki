@@ -27,6 +27,7 @@
 * [redis sentinel 승격 테스트 실패 오류](https://github.com/Gathering-Project/Gathering/wiki/redis-sentinel-%EC%8A%B9%EA%B2%A9-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%8B%A4%ED%8C%A8-%EC%98%A4%EB%A5%98) <br>
 * [kafka 버전관리 오류](https://github.com/Gathering-Project/Gathering/wiki/kafka-%EB%B2%84%EC%A0%84%EA%B4%80%EB%A6%AC-%EC%98%A4%EB%A5%98) <br>
 * [Kafka로 서버간 데이터 전송시 직렬화,역직렬화 실패 오류](https://github.com/Gathering-Project/Gathering/wiki/Kafka%EB%A1%9C-%EC%84%9C%EB%B2%84%EA%B0%84-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%84%EC%86%A1%EC%8B%9C-%EC%A7%81%EB%A0%AC%ED%99%94,%EC%97%AD%EC%A7%81%EB%A0%AC%ED%99%94-%EC%8B%A4%ED%8C%A8-%EC%98%A4%EB%A5%98) <br>
+* [API 중복 호출 문제 해결](https://github.com/Gathering-Project/Gathering/wiki/API-%EC%A4%91%EB%B3%B5-%ED%98%B8%EC%B6%9C-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0) <br>
 
 ## DevOps
 * [EC2 환경변수 오류](https://github.com/Gathering-Project/Gathering/wiki/EC2-%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-%EC%98%A4%EB%A5%98) <br>
