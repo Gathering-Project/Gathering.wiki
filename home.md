@@ -1,7 +1,7 @@
 # 💡 기술적 의사결정
 * [🍃 채팅 서비스 기술적 의사결정](https://github.com/Gathering-Project/Gathering/wiki/%EC%B1%84%ED%8C%85-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95) <br>
 * [🍎 이벤트 참가관리의 Redis와 Redisson 의사 결졍](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%8D%8E-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%B0%B8%EA%B0%80%EA%B4%80%EB%A6%AC%EC%9D%98-Redis%EC%99%80-Redisson-%EC%9D%98%EC%82%AC-%EA%B2%B0%EC%A1%8D) <br>
-* [🍭엘라스틱 서칭 기술적 의사결정](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%8D%AD%EC%97%98%EB%9D%BC%EC%8A%A4%ED%8B%B1-%EC%84%9C%EC%B9%AD-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95) <br>
+* [🍭엘라스틱 서치 기술적 의사결정](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%8D%AD%EC%97%98%EB%9D%BC%EC%8A%A4%ED%8B%B1-%EC%84%9C%EC%B9%AD-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95) <br>
 
 <br>
 
@@ -11,7 +11,7 @@
 * [🔒 동시성제어 테스트 결과 (분산락 VS 낙관락)](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%94%92-%EB%8F%99%EC%8B%9C%EC%84%B1%EC%A0%9C%EC%96%B4-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%B0%EA%B3%BC-(%EB%B6%84%EC%82%B0%EB%9D%BD-VS-%EB%82%99%EA%B4%80%EB%9D%BD)) <br>
 * [💾 1대1 채팅 인사이트 도출(비동기화 적용)](https://github.com/Gathering-Project/Gathering/wiki/1%EB%8C%801-%EC%B1%84%ED%8C%85-%EB%B9%84%EB%8F%99%EA%B8%B0%ED%99%94-%EC%A0%81%EC%9A%A9) <br>
 * [😤 1대1 채팅 인사이트 도출(QOS 적용)](https://github.com/Gathering-Project/Gathering/wiki/1%EB%8C%801-%EC%B1%84%ED%8C%85-QOS-%EC%A0%81%EC%9A%A9%ED%95%98%EC%97%AC-%EB%A9%94%EC%84%B8%EC%A7%80-%EC%88%98%EB%A5%BC-%EC%A0%9C%ED%95%9C%ED%95%98%EC%97%AC-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%88%EC%A0%95%EC%84%B1-%ED%96%A5%EC%83%81) <br>
-* [🎈엘라스틱 서치 데이터 시각화(Kibana)]
+* [🎈엘라스틱 서치 데이터 시각화(Kibana)](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%8E%88%EC%97%98%EB%9D%BC%EC%8A%A4%ED%8B%B1-%EC%84%9C%EC%B9%98-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%8B%9C%EA%B0%81%ED%99%94(Kibana)) <br>
 <br>
 
 
