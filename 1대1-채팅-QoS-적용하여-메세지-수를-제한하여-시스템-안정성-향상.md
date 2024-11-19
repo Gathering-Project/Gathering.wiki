@@ -66,7 +66,6 @@ Pause Duration | 5ms | 8.75ms | 75% 증가
 ![image (25)](https://github.com/user-attachments/assets/b7fb7c5f-711b-445f-af50-5d1bd34799e6)
 
 ![image (23)](https://github.com/user-attachments/assets/dc2648d9-5ba6-4cef-bac8-54c65508c6a7)
-
 ![image (24)](https://github.com/user-attachments/assets/8a21be29-c7fb-47af-81a7-e36f65ea3398)
 
 Pause Duration이 높아진 이유는 QoS로 인해 메시지를 처리하는 동안 메모리를 더 오래 점유하게 되면서 Garbage Collection(GC) 작업의 빈도가 감소하고, GC가 더 효과적으로 실행되기 때문입니다. 메시지가 과도하게 큐에 쌓이는 것을 방지하면서도 메시지 처리 속도를 제어하기 때문에, 시스템이 안정적인 상태를 유지할 수 있습니다. 이는 메시지 손실이나 중복 처리 가능성을 줄이는 데 기여하며, 메시지가 안전하게 처리되도록 돕습니다.
