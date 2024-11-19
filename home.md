@@ -1,7 +1,7 @@
 # 💡 기술적 의사결정
 * [🍃 채팅 서비스 기술적 의사결정](https://github.com/Gathering-Project/Gathering/wiki/%EC%B1%84%ED%8C%85-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95) <br>
 * [🍎 이벤트 참가관리의 Redis와 Redisson 의사 결졍](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%8D%8E-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%B0%B8%EA%B0%80%EA%B4%80%EB%A6%AC%EC%9D%98-Redis%EC%99%80-Redisson-%EC%9D%98%EC%82%AC-%EA%B2%B0%EC%A1%8D) <br>
-* [🍭엘라스틱 서치 기술적 의사결정](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%8D%AD%EC%97%98%EB%9D%BC%EC%8A%A4%ED%8B%B1-%EC%84%9C%EC%B9%AD-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95) <br>
+* [🍭엘라스틱 서치 기술적 의사결정](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%8D%AD%EC%97%98%EB%9D%BC%EC%8A%A4%ED%8B%B1-%EC%84%9C%EC%B9%98-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95) <br>
 
 <br>
 
