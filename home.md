@@ -7,7 +7,7 @@
 * [🍖 위치기반 장소추천 서비스 기술적 의사 결정]()<br>
 * [💸 광고 스케쥴링 시스템 기술적 의사결정](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%92%B8-%EA%B4%91%EA%B3%A0-%EC%8A%A4%EC%BC%80%EC%A5%B4%EB%A7%81-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95)<br>
 * [💳 결제 중복 요청 방지 기술적 의사결정](https://github.com/Gathering-Project/Gathering/wiki/%EA%B2%B0%EC%A0%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%A4%91%EB%B3%B5-%EC%9A%94%EC%B2%AD-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)<br>
-
+* [🍃 메세지 큐 선택: Kafka vs RabbitMQ](https://github.com/Gathering-Project/Gathering/wiki/%EB%A9%94%EC%8B%9C%EC%A7%80-%ED%81%90-%EC%84%A0%ED%83%9D-:-Kafka-vs-RabbitMQ)<br>
 
 # 📊 Insight
 * [🫙 캐싱 인사이트 도출](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%AB%99-%EC%BA%90%EC%8B%B1) <br>
