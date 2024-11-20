@@ -3,7 +3,7 @@
 * [🔒 이벤트 참가 동시성 제어 기술적 의사결정](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%94%92-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%B0%B8%EA%B0%80-%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%A0%9C%EC%96%B4-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95)<br> 
 * [🍎 Redis 장애 대응책 기술적 의사결정](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%8D%8E-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%B0%B8%EA%B0%80%EA%B4%80%EB%A6%AC%EC%9D%98-Redis%EC%99%80-Redisson-%EC%9D%98%EC%82%AC-%EA%B2%B0%EC%A1%8D) <br>
 * [🍭 엘라스틱 서치 기술적 의사결정](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%8D%AD%EC%97%98%EB%9D%BC%EC%8A%A4%ED%8B%B1-%EC%84%9C%EC%B9%98-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95) <br>
-* [📌  Kafka 적정 파티션 의사 결정]()<br>
+* [📌  Kafka 적정 파티션 의사 결정](https://github.com/Gathering-Project/Gathering/wiki/Kafka-%EC%A0%81%EC%A0%95-%ED%8C%8C%ED%8B%B0%EC%85%98-%EC%9D%98%EC%82%AC-%EA%B2%B0%EC%A0%95)<br>
 * [🍖 위치기반 장소추천 서비스 기술적 의사 결정]()<br>
 * [💸 광고 스케쥴링 시스템 기술적 의사결정](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%92%B8-%EA%B4%91%EA%B3%A0-%EC%8A%A4%EC%BC%80%EC%A5%B4%EB%A7%81-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95)<br>
 * [💳 결제 중복 요청 방지 기술적 의사결정](https://github.com/Gathering-Project/Gathering/wiki/%EA%B2%B0%EC%A0%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%A4%91%EB%B3%B5-%EC%9A%94%EC%B2%AD-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)<br>
