@@ -19,7 +19,7 @@
 * [😤 1대1 채팅 인사이트 도출(QOS 적용)](https://github.com/Gathering-Project/Gathering/wiki/1%EB%8C%801-%EC%B1%84%ED%8C%85-QOS-%EC%A0%81%EC%9A%A9%ED%95%98%EC%97%AC-%EB%A9%94%EC%84%B8%EC%A7%80-%EC%88%98%EB%A5%BC-%EC%A0%9C%ED%95%9C%ED%95%98%EC%97%AC-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%88%EC%A0%95%EC%84%B1-%ED%96%A5%EC%83%81) <br>
 * [🎈엘라스틱 서치 데이터 시각화(Kibana)](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%8E%88%EC%97%98%EB%9D%BC%EC%8A%A4%ED%8B%B1-%EC%84%9C%EC%B9%98-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%8B%9C%EA%B0%81%ED%99%94(Kibana)) <br>
 * [🚀 트러블 슈팅을 통한 매칭 서버 고도화](https://github.com/Gathering-Project/Gathering/wiki/%EB%A7%A4%EC%B9%AD-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B3%A0%EB%8F%84%ED%99%94-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)<br>
-
+* [🦦인덱싱 적용 후 & 엘라스틱 서치 적용 후 성능 비교](https://github.com/Gathering-Project/Gathering/wiki/%F0%9F%A6%A6%EC%9D%B8%EB%8D%B1%EC%8B%B1-%EC%A0%81%EC%9A%A9-%ED%9B%84-&-%EC%97%98%EB%9D%BC%EC%8A%A4%ED%8B%B1-%EC%A0%81%EC%9A%A9-%ED%9B%84-%EC%84%B1%EB%8A%A5-%EB%B9%84%EA%B5%90)<br>
 <br>
 
 --- 
